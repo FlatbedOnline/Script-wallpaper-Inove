@@ -1,7 +1,6 @@
 #!/bin/bash 
 
 #Aqui que se coloca as variáveis.
-info=$(neofetch --stdout)
 sn=$(sudo dmidecode -s system-serial-number) #serial number
 usuario=$1
 hostname=$(hostname)
@@ -49,7 +48,7 @@ convert "$caminho" \
 
 gsettings set org.gnome.desktop.background picture-uri "file://$caminho"
 
-echo -e "$output5" >> "$usuario".txt
+echo -e "$output" >> "$usuario".txt
 
 else
 	exit 0
